@@ -2,7 +2,7 @@ import java.io.*;
 import java.net.*;
 import java.util.*;
 
-class program934
+class Server934
 {
     public static int ClientCount = 1;
 
