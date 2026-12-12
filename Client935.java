@@ -2,7 +2,7 @@ import java.io.*;
 import java.net.*;
 import java.util.*;
 
-class program935
+class Client935
 {
     public static void main(String A[])
     {
